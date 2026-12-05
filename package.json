@@ -43,7 +43,7 @@
   "bugs": {
     "url": "https://github.com/retiform-labs/matrix-mcp-server/issues"
   },
-  "homepage": "https://github.com/retiform-labs/matrix-mcp-server#readme",
+  "homepage": "https://retiform.dev",
   "files": [
     "src/",
     "config.example.json5",

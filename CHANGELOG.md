@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   after the org rename. Now targets `retiform-labs`.
 ## [Unreleased]
 
+### Changed
+- `homepage` now points at https://retiform.dev instead of the GitHub repository, so the npm page links to our own site.
+
 ## [1.0.0] - 2026-08-21
 
 ### Added
